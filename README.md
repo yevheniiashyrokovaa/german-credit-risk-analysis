@@ -1,2 +1,2 @@
 # german-credit-risk-analysis
-Machine learning project analyzing the German Credit Risk dataset. Includes exploratory data analysis, feature engineering and classification models to predict whether a banking customer is a good or bad credit risk.
+It is a machine learning project analyzing the German Credit Risk dataset. Includes exploratory data analysis, feature engineering and classification models to predict whether a banking customer is a good or bad credit risk.
